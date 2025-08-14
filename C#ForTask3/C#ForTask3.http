@@ -1,0 +1,6 @@
+@C_ForTask3_HostAddress = http://localhost:5013
+
+GET {{C_ForTask3_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
